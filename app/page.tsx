@@ -130,6 +130,9 @@ const copy = {
     contactText:
       "Busco oportunidades como Engenheiro de Software ou Desenvolvedor Full Stack, preferencialmente no modelo PJ. Estou aberto a posições remotas, híbridas ou presenciais.",
     emailCta: "Enviar um e-mail",
+    whatsappCta: "Conversar pelo WhatsApp",
+    whatsappMessage:
+      "Olá, Henrique! Vi seu portfólio e gostaria de conversar sobre uma oportunidade profissional.",
     footer: "Projetado e desenvolvido por Henrique Lucek Gaspar.",
   },
   en: {
@@ -257,6 +260,9 @@ const copy = {
     contactText:
       "I’m looking for Software Engineer or Full-Stack Developer opportunities, preferably as a contractor. I’m open to remote, hybrid and on-site positions.",
     emailCta: "Send an email",
+    whatsappCta: "Message me on WhatsApp",
+    whatsappMessage:
+      "Hi, Henrique! I saw your portfolio and would like to talk about a professional opportunity.",
     footer: "Designed and developed by Henrique Lucek Gaspar.",
   },
 } as const;
@@ -464,10 +470,24 @@ export default function Home() {
             <p className="section-label">{t.contactLabel}</p>
             <h2 className="contact-title">{t.contactTitle}</h2>
             <p>{t.contactText}</p>
-            <a className="email-link" href="mailto:henrique.lucek@hotlines.com.br">
-              {t.emailCta}
-              <span aria-hidden="true">↗</span>
-            </a>
+            <div className="contact-actions">
+              <a
+                className="email-link"
+                href="mailto:henrique.lucek@hotlines.com.br"
+              >
+                {t.emailCta}
+                <span aria-hidden="true">↗</span>
+              </a>
+              <a
+                className="whatsapp-link"
+                href={`https://wa.me/5544999126801?text=${encodeURIComponent(t.whatsappMessage)}`}
+                rel="noreferrer"
+                target="_blank"
+              >
+                {t.whatsappCta}
+                <span aria-hidden="true">↗</span>
+              </a>
+            </div>
             <a
               className="email-address"
               href="mailto:henrique.lucek@hotlines.com.br"

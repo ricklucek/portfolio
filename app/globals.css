@@ -179,7 +179,8 @@ button:focus-visible {
 }
 
 .primary-link,
-.email-link {
+.email-link,
+.whatsapp-link {
   display: inline-flex;
   align-items: center;
   justify-content: space-between;
@@ -198,7 +199,8 @@ button:focus-visible {
 }
 
 .primary-link:hover,
-.email-link:hover {
+.email-link:hover,
+.whatsapp-link:hover {
   transform: translateY(-2px);
   border-color: var(--pink);
   background: rgba(242, 61, 166, 0.13);
@@ -206,6 +208,7 @@ button:focus-visible {
 
 .primary-link span,
 .email-link span,
+.whatsapp-link span,
 .socials span {
   color: var(--pink);
 }
@@ -626,8 +629,30 @@ button:focus-visible {
   margin: 0;
 }
 
-.email-link {
+.contact-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
   margin-top: 34px;
+}
+
+.contact-actions .email-link,
+.contact-actions .whatsapp-link {
+  margin-top: 0;
+}
+
+.whatsapp-link {
+  border-color: rgba(87, 220, 157, 0.35);
+  background: rgba(87, 220, 157, 0.07);
+}
+
+.whatsapp-link:hover {
+  border-color: #57dc9d;
+  background: rgba(87, 220, 157, 0.13);
+}
+
+.whatsapp-link span {
+  color: #57dc9d;
 }
 
 .email-address {
